@@ -1,0 +1,8 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="80" fill="#F3F4F6" stroke="#E5E7EB" stroke-width="2"/>
+  <path d="M70 85C70 80.0294 74.0294 76 79 76H121C125.971 76 130 80.0294 130 85V115C130 119.971 125.971 124 121 124H79C74.0294 124 70 119.971 70 115V85Z" fill="#D1D5DB"/>
+  <circle cx="85" cy="95" r="4" fill="#9CA3AF"/>
+  <circle cx="115" cy="95" r="4" fill="#9CA3AF"/>
+  <path d="M90 110C90 107.239 92.2386 105 95 105H105C107.761 105 110 107.239 110 110" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round"/>
+  <text x="100" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#6B7280">暂无内容</text>
+</svg>

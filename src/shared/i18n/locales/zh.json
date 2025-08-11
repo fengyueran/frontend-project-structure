@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "home": "首页",
+    "products": "商品",
+    "orders": "订单",
+    "login": "登录",
+    "register": "注册",
+    "logout": "退出登录"
+  },
+  "auth": {
+    "login": "登录",
+    "register": "注册",
+    "logout": "退出登录"
+  },
+  "cart": {
+    "title": "购物车 ({{count}})"
+  },
+  "user": {
+    "greeting": "你好，{{name}}",
+    "defaultName": "用户"
+  },
+  "home": {
+    "title": "欢迎来到我们的商城",
+    "description": "发现最优质的商品，享受最便捷的购物体验",
+    "shopNow": "立即购物",
+    "hero": {
+      "title": "欢迎来到我们的商城",
+      "description": "发现最优质的商品，享受最便捷的购物体验",
+      "startShopping": "开始购物"
+    },
+    "categories": {
+      "title": "商品分类",
+      "subtitle": "按分类浏览",
+      "electronics": "电子产品",
+      "electronics.desc": "最新的数码产品和科技设备",
+      "clothing": "服装",
+      "clothing.desc": "时尚服饰，适合每个人",
+      "books": "图书",
+      "home": "家居用品"
+    },
+    "featured": {
+      "title": "精选商品",
+      "viewAll": "查看全部"
+    }
+  }
+}

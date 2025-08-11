@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "orders": "Orders",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "cart": {
+    "title": "Cart ({{count}})"
+  },
+  "user": {
+    "greeting": "Hello, {{name}}",
+    "defaultName": "User"
+  },
+  "home": {
+    "title": "Welcome to Our Store",
+    "description": "Discover the finest products and enjoy the most convenient shopping experience",
+    "shopNow": "Shop Now",
+    "hero": {
+      "title": "Welcome to Our Store",
+      "description": "Discover the finest products and enjoy the most convenient shopping experience",
+      "startShopping": "Start Shopping"
+    },
+    "categories": {
+      "title": "Categories",
+      "subtitle": "Browse by Category",
+      "electronics": "Electronics",
+      "electronics.desc": "Latest gadgets and tech products",
+      "clothing": "Clothing",
+      "clothing.desc": "Fashion and apparel for everyone",
+      "books": "Books",
+      "home": "Home & Garden"
+    },
+    "featured": {
+      "title": "Featured Products",
+      "viewAll": "View All"
+    }
+  }
+}

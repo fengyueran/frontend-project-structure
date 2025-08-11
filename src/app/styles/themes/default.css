@@ -1,0 +1,17 @@
+/* ===== 默认主题配置 ===== */
+@import '../variables.css';
+
+:root,
+[data-theme='light'] {
+  /* 主题特定变量 */
+  --theme-background: var(--color-white);
+  --theme-surface: var(--color-gray-50);
+  --theme-text: var(--color-gray-900);
+  --theme-text-secondary: var(--color-gray-600);
+  --theme-border: var(--color-gray-200);
+  --theme-accent: var(--color-primary);
+
+  /* 兼容性变量（保持向后兼容） */
+  --background: var(--theme-background);
+  --text: var(--theme-text);
+}
